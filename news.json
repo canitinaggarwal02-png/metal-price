@@ -1,6 +1,22 @@
 {
  "cobalt": [
   {
+   "date": "2026-12-02",
+   "title": "Democratic Republic of the Congo Halts Cobalt Exports as Prices Fall",
+   "source": "MiningFeeds",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcGUtbEpSTWFhTGFhT2Nwc1pVRzdpOHNPaWVncnA3LU95UVJsbVBEZ0JRT2JEOURYTFZaM2JxMTFXTUdXVHFQV2Vqd09zV3lleUhLazdUTEFOSFp2VFVGdkNHUHJ3RzZBN1NOLWVuTE9ZcW1oVTlfLXdzUzJsUkVyYWc5cFZOdC0yU3lTMXhNUVE3cEVJVml3NXlsSm5hZw?oc=5",
+   "score": 0,
+   "why": "halt, fall"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Lithium Nickel Manganese Cobalt Oxide (NMC) Cathodes Market in South Korea: Size, Trends and Forecast to 2035",
+   "source": "IndexBox",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOX1RydFV0LUNMVU1HYnFFX05DdnctTnR0REQ0WXpwckVENVU2SWRaMUdoQ0c2WEd3R3BscGlQYWMybnFFZjBOcW9XZDRYSzNqbmlZNFBHa21Xam1IcnZLS3lmWHVLNmw4N3hSaVo3eEE0eXhxOHZMeEUwRDRULWc5S0JOMVd0T2EzdmFQZDZwRThQM2lRaUdkME01NTBjc2N6RjNSYjcwb3N3OEJUQnBFQl9fNm9LZk14SG9KaHkzRTB5RzZvaW03MXBTM2w3SllNU2VTeXVn?oc=5",
+   "score": 0,
+   "why": ""
+  },
+  {
    "date": "2026-12-01",
    "title": "Congo suspends cobalt exports in fresh shock to global battery supply chains",
    "source": "Proactive Investors Australia",
@@ -63,6 +79,14 @@
    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRUdhclhHRmUwTGZLcnRYdTAxY21pQjJNNFFremkwSWlCejVTekk3ZVB3WFRBczNrNXhUTmNRMnQ3Z201NEJyeUpheXZHV0E2dVBNdDZvMDlNQkhaWmQ3MGZoOVE0b2ZxeThwRDg0ZVpCalBhSGotT0VMcEhCWmNpMGY4eUVmRmNuU3JtbDA3VU5EUmY4Wi1kMWtBSnY0Q3VhdmFSYnI2MXdqbnlyQ25tbUg1YXhsYXBudzdUeGxFZTdoYnQzQ1dJclVCWUxwVHhUMUV3MWtCbmZ3YXdlRnJPOW4xcDEzV3M1QnQyS1pvRWJnNUNYSWFxOUNXaFdrOTFrak81RmJydlRnbW1NdGl4anEzc2dBT1lYOVhRUENFaw?oc=5",
    "score": 0,
    "why": ""
+  },
+  {
+   "date": "2026-12-01",
+   "title": "Congo export ban fires ASX cobalt hopefuls onto the radar",
+   "source": "Stockhead",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaXFuMi1JQWtXX1pxZ09SSGZhUmp4anVRa1d4MDlKNllackFzdnFJNmdHSFdUR21SWlJYSVgxSHJBTzE4dWkyZnNXN2RIaWlIU2llbFRVSC1Ea2VxdllTd1FYWVBTY0JGV0NwSWQ4cWUzWEduMGw5ejB6TUJEZS1JMmNTTUNKNEwtbU96amVyeEdFWmpSVHlyNw?oc=5",
+   "score": 1,
+   "why": "export ban"
   },
   {
    "date": "2026-11-30",
@@ -455,33 +479,41 @@
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNalRHUEMtSGlyZ2VqRnlOSjNNWko0TmR3bk9jYmFHYVpQS2pMdUZHTWxyZFQtV2hUZHRGVXZGOFFzM1kyNWVteERrMTE5WC1xZ2x0UVlPSWtWSXduR0tkOXdDZ3d5eE9ac1JLRXZwZWtsUWhfZ3hJa3JxUWlycUplMWwzWnFLMnpVaDJDSXVNcnVycVZqNXBpODFXZ3A4SEV6VG01cmNSblJiYnJnZWJTX1JIeF9pcGRiYzB5ck5ibGJ1VGg2VTB6NXA5Q2pJa0xBcXNaeElvdldwQQ?oc=5",
    "score": 1,
    "why": "gain"
-  },
+  }
+ ],
+ "nickel": [
   {
-   "date": "2026-11-26",
-   "title": "Congo's cobalt ban leads Africa's turn to China-style export controls on minerals",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVENJWkdMVnlXSG0tS3RfMmpURGkydWVvU1luamI0eVk3bTllcEFzUUlpTUl0NG1ESS04OGFZS3NjSmxKY3pOTmpuMkJmLUJHUGZkLUk5S2FVNEtXUk8tVFdRTzA4Q0Y2SlpCM0dEMUszQm1tSFNKYmozNlE3UFQ2dTN2UE5nQTJiUTdyQnhPZ0JjUQ?oc=5",
+   "date": "2026-12-02",
+   "title": "Indonesia Targets $19,000 Nickel Prices Through Production Curbs",
+   "source": "Jakarta Globe",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX3dCeDlQc2RZSWhXN0trME81NzFCdWxQWnJLT1lFczhibUFETUxPVGdCSEtrdFRVZ2szdDFPalphbERBSnFLbUJqdjI5SG9qSmJlVzhCdEV0QVZNcFpYYTJCUzkweHk4NXBfRmtRMElsSVZ5eEtYTFFFTUlVUTBKaWZuUV81WmlkWUhwODdjWlB4SU5xNFo4V2ZMZw?oc=5",
    "score": 0,
    "why": ""
   },
   {
-   "date": "2026-11-26",
-   "title": "Cobalt jumps 33% ahead of Congo export ban",
-   "source": "Canadian Mining Journal",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0U0OFhrR19fLWxUSUNtQUdnSjJLYmJTYTdyZlBXcThFaE9QeFNxb0NlN0hMR013QXRuWDNia081R2ptckxJbTNwZVVGSWc3M1pVclRDWVk4a1ZZakYybjd1VjZCWGluRTllMHR2dXQwTlRhVkxNaGUwT28wMThqYUM5el9SYWppS3ZsOURR?oc=5",
+   "date": "2026-12-02",
+   "title": "Crude oil rebounds notably, base metals broadly rise, ex-China base metals mostly gain over 1%, SHFE nickel leads the gains [Overnight market]",
+   "source": "Shanghai Metals Market",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPLVViZWNNcHIwVnBNNW4yNmZGaHdVQVZuLVFMbnlSMHFkb2xuWXlUSEdGOGN6R3B0WVEzZjNuVVJ5S1pkSjJUOGJ3NmV6WmNfV1J1UWNxVjltU0VxejBDS3c0aXg3Z2pfTkszY2dhVkJiRDVVdXVfZVctQm5lcVBCZVk0T3UtQ2Y0NEpMQW43aVN1bnNQeGZ2aTdweVR2RF9UWEw2VnlNbklUeUxUSmNfbzlza0s2dDZjNWtkSE53Y3ExOUhJb0laaEN3QThPdTZGS1JQMDA3QXJmM1lLRjU5dDRmZ0V5dUt6bHpqblMyeGFNZ0J5RFd3ZE94V1BuV1FMb3hFdUVrdU5Uc3FqOUQ4Z3dvMlVUWDZqNjRVTkQyMXRYY2p6QU0tSF8zdVk0Vk5WWWtmU1l3?oc=5",
    "score": 1,
-   "why": "export ban, jump"
+   "why": "rise, gain, rebound"
   },
   {
-   "date": "2026-11-26",
-   "title": "Cobalt price jumps 33% ahead of Congo export ban",
-   "source": "The Northern Miner",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbDZoSUoyYmR6UVFhNjFqb2hFZkxXNUppWHU0MDhyRW5rVjNCdllXel9hUkNHekpSVXoxMVpoblB2bGZ6dENoYVlDTGtlNXo4TnFUN216OGc1WHlPcHFNb2VuYktuWnFJbGdNZHJPR2Z1RzJfWGIxalNXcjdUSlNMUWFCbHh6WHh5RlFja09qYkJ4Zw?oc=5",
-   "score": 1,
-   "why": "export ban, jump"
-  }
- ],
- "nickel": [
+   "date": "2026-12-02",
+   "title": "Trafigura Cancels 51,168 Tons of LME Nickel",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOXzhobVg3d1pacUxaa2pQam5PM2V6RHVxSUJpYjJTdHd4cEJOc2NBaHFnT3RUZTlpcF83NjM1WnZvTFY5U090TGRTYWI5MVdLbjdwMUVHaFVpeVJUQUtmSF9reDhWMmZFd2Z0Z3BZTzFOWnJybW0xMmswSlJsYTJ5a05B?oc=5",
+   "score": 0,
+   "why": ""
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Nickel Industries Eyes A Wetter Ramp-Up In Indonesia",
+   "source": "Finimize",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPajZVZk9hVG1LU3VheldRWHBWWllPM2s2RnBrckxIOGY3bVg1X2RDdFNwbUxaU0RMTUx4NlJyb0plUlNyb2VfNGxVSW4td2gyOWxKYm11QnI5aXJSMWJObENnS1B5eFJseE41amJzMGdQd2xKV3A4enh6UWIwWWhBelpKRFQ1ZUFL?oc=5",
+   "score": 0,
+   "why": ""
+  },
   {
    "date": "2026-12-01",
    "title": "[SMM Nickel Morning Meeting Summary] China's PMI marginal improvement repairs external sentiment, most-traded SHFE nickel contract opens higher, then consolidates and pulls back",
@@ -929,40 +961,8 @@
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVEY1QzFUd2drSDNpaTA2UkNxMDNwZjJ3NHdzaG9Sd0t0OTVXRnZDN1JPVkZaclhJZlVaeFFMNjk5RGNZaUsxY2ZZSlBmV2U3Wl9Bc1dvMUFackxPdHF2a1I0bnM2Zk1tRzR3ODZjMHJ0MmFrUUZQRHp4ei1QeHNkd3FWQ2JfUWg5Ny02eVozaGs0LWFxb0k1c1RKb1J0bkNtbmIxa1dsSmp1VS1HRG9yTlpsYkZZMXdDWENIcnNVTEhtZlJzUW1DSG81dFdib2lPTUNyU1B30gHbAUFVX3lxTE16ZkptQVpoWkJNT3dITzQ1Y2o5SHNyUkZoWnZSMWlkcGJNYWN4RDFiVXZadVBnM3pLeXBJbEktc3dBNlJpbDZ1alBFT3hYR2FsaDRkWkxWUUtmRlRDNC1GdWg5R0ItRE5ZMlBxMkVMQXB4UE1lWGhYanZLSjR5Vzc3MEZjMDFYZnlYZFpsZ1NOTFplRGtGT3p6ZTI0M0tVT3RuU1hxZEdnVHBnVklINzN4dUE1eFBCNjQ2UGNudVpYSm1TR0tRWE1vN2VDcU1Kd1BKUjJ2ejJ3cWxjWQ?oc=5",
    "score": 0,
    "why": ""
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Gasoline Price falls a Nickel a Litre, Diesel tumbles a Dime in Latest Setting by the Nova Scotia Energy Board",
-   "source": "989 XFM",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZmxORXFiMUtodlFZX2dSaEp4SlF4X1JxNGxMTi1IaXdJaWJQaGJybHNJZmZocGdtZUJpXzBYckxuc3NPSWJsRGhTZENKUXBPVDc2ZGpTOXhLVmI5REY3dGprSmlILUVKN25oQWtnS2UwZG5UaEQ4c1J4MTExRnpCV2NqU241Yk9iaG5sVWl3RlRyTV9pclVqY2hPajZ5RTdNT25vYVU4TzhzQldfQVFTUm5EeTBVYlpXc2xFRzB1elprbEFEWkhyQUgza0k?oc=5",
-   "score": -1,
-   "why": "fall, falls, tumble"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Indonesian nickel boss possibly involved in treason against Prabowo\u2019s government, official says",
-   "source": "",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b252cd95441678ea7e73ce289523a&url=https%3a%2f%2fwww.mining.com%2fweb%2findonesian-nickel-boss-possibly-involved-in-treason-against-prabowos-government-official-says%2f&c=2470262122442829959&mkt=en-us",
-   "score": 0,
-   "why": ""
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Nickel Mines Stock Price Forecast. Should You Buy NIC.AX?",
-   "source": "StockInvest.us",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sY2dkZUxJSGgzWmZKREVpUklaWVU5V3ZPaFk0Ry1reU5LWF9GcktmdTVkRUtsQlZleFZVNHNic0NpcGhRVjdMQXpMQQ?oc=5",
-   "score": 0,
-   "why": ""
-  },
-  {
-   "date": "2026-11-27",
-   "title": "Indonesia Prosecutors Say Nickel-Money-Laundering Probe Remains Focus",
-   "source": "https://streamlinefeed.co.ke/",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcEVqSXFBd0tVUlZfTm5JNWV3Z0ZWZjg0ek42V1hBMXNueEQzOHFqdlQ1endmOU1jNG9vRXJhSnpwV29SQlZoLTREUS15TXlPNlM4SmREaFZVOG1HTmI5UEpwemo5dHhwM21RTHZhZjNJanJjZmlHemNYUkJxc1FNMF94S1NLUWwxdkR5OXFJdW5ZVWNfUElYVWEtaW1FUQ?oc=5",
-   "score": 0,
-   "why": ""
   }
  ],
- "updated": "02 Dec 2026 03:15 IST",
+ "updated": "02 Dec 2026 14:33 IST",
  "note": "Headlines from Google News / Bing News RSS. score +1 = news that usually pushes the price up, -1 = down, 0 = neutral, by keyword."
 }
