@@ -9,6 +9,14 @@
    "why": ""
   },
   {
+   "date": "2026-12-05",
+   "title": "Google\u2019s VS Code extension reportedly lists Gemini 4 Cobalt and Krypton as Pro models",
+   "source": "Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWnpJQUZ6WHNoSFl5eGo1VGtqcWhLbXk2cmlZMk44MnV3YVdub2RydDlLZGVRQVBHdEl1SVVmUWMyNEpob0paTC1KdVVOSWxhX3ZsTkxpcXVGUWRXcVRxQTBmcldGXzJPYmtHblZEOFAzQWRXZlFMaA?oc=5",
+   "score": 0,
+   "why": ""
+  },
+  {
    "date": "2026-12-04",
    "title": "Congo Halts Cobalt Exports Again. This Time, The Market Has Moved On",
    "source": "The China-Global South Project",
@@ -471,14 +479,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WdTFDQWZiQ2JqOUdaQVJBMlo2NjlNX0hJbDh2TGZCSUM5Q1dQWFlKdnhUd0ZSMzJKTWFjUkdwM1QyeUNRQVJOME5JWXJWMm43NUNCUmx5al9aQXZ4SDljbjRacVdPYUxGczBWeVRkVzQ?oc=5",
    "score": 1,
    "why": "halt"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "World's top producer of cobalt, critical for rechargeable batteries, bans exports",
-   "source": "",
-   "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b116f4f6db14e11a652efb76296c44e&url=https%3a%2f%2fwww.nbcnewyork.com%2fnews%2fnational-international%2fcongo-halts-cobalt-exports-metal-rechargeable-batteries%2f6577358%2f&c=12293349443687502197&mkt=en-us",
-   "score": 0,
-   "why": ""
   }
  ],
  "nickel": [
@@ -963,6 +963,6 @@
    "why": "weak demand"
   }
  ],
- "updated": "05 Dec 2026 16:54 IST",
+ "updated": "06 Dec 2026 00:57 IST",
  "note": "Headlines from Google News / Bing News RSS. score +1 = news that usually pushes the price up, -1 = down, 0 = neutral, by keyword."
 }
