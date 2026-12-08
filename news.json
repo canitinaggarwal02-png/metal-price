@@ -33,6 +33,22 @@
    "why": ""
   },
   {
+   "date": "2026-12-08",
+   "title": "Cobalt Prices Surged by Nearly 70% in November, but Momentum Stalled in December",
+   "source": "Sunsirs",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uNE9rZmRzczBmN1UwOWpmZE81eWNGMmJjZkc1RVZ1Q0VQalg3dUtBZXcwc0pfdlctWG1Ob0RQendhRV9iT2ZrbXBDVjFhcFZicEdqUFNkeER4YmFDUkE?oc=5",
+   "score": 1,
+   "why": "surge"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Cobalt Market Tracks DRC Export Policy, Chinese Refining and Battery Chemistry Shifts",
+   "source": "kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMU9sQmdrVWZHbkxMOFpLMThxN1lKdFJxTlZPWWd3dGU3S3lVZHdMWEhWdER5VjctWkFmWEZIN010XzlqdEJYWm02LWxna180bnRndm1zM3lQVU9icy1WM1NOdjVlX3BCRmJiNHQ5ZnpCeWNtaWxlYVZYcDN3MWpNcHpQVkNBbmxJbU0tZXhwR2hWaHdVcHVNc0RCaHRLbDc1T3FOUE9JSnFwdHl4cnpjN2gybEZ1N0w3cENqc3J3?oc=5",
+   "score": 0,
+   "why": ""
+  },
+  {
    "date": "2026-12-07",
    "title": "Canada\u2019s Kraken Copper-Nickel-Cobalt Project Extends Mineralization 2.3 Km South and Begins Metallurgical Testing",
    "source": "Shanghai Metals Market",
@@ -463,22 +479,6 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLU9RUUYwTjBGYU94c3JmeFMwYWZIY3JuLU1JbWRMVkhqTFFxa1JxSmk0S09SbkE2RlpvY1JiSnZPbm9NV1FrU3FBblNreHdEbUU2dFIxZ3p6ZHNfS3BXSGtvbTBKUEZSR3VCT3lvNGYtYkdZNGNrYXFDckl3ZWVCTGRvOERHR3RVVVdVdjFWX3Y2bE9BWW1NenJHcHJIZ3pi?oc=5",
    "score": 0,
    "why": ""
-  },
-  {
-   "date": "2026-11-30",
-   "title": "Cobalt Faces a Supply Shock as Congo Export Controls Reshape the Battery Market",
-   "source": "kalkine.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGRlZWJyanM4bU9RZW9sVUo1MGxxdXNDaDl2NExvb293Umo2NXJxWE9pcDNDaVRUbmljclZKdXYyRmk2QzJDM2RsdUxoN1FRTkNGc1FscU82OUVGYkd5U19RWG1BWktqR2tUMW1YX05lY0FoaXJiVzVyN1RxOUNxa1BqSlI5WXJyNkpjM3JfMWtjZTB2RlQtYkhhaF9LOHNhT0IyYy00Tmp3eko3QUg2dlhSVjZtSmtHc2FB?oc=5",
-   "score": 0,
-   "why": ""
-  },
-  {
-   "date": "2026-11-30",
-   "title": "World\u2019s biggest producer Congo suspends export of cobalt critical for rechargeable batteries",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5",
-   "score": 1,
-   "why": "suspend"
   }
  ],
  "nickel": [
@@ -963,6 +963,6 @@
    "why": "surge, rise, rising, gain, fall, falls"
   }
  ],
- "updated": "08 Dec 2026 19:21 IST",
+ "updated": "09 Dec 2026 03:56 IST",
  "note": "Headlines from Google News / Bing News RSS. score +1 = news that usually pushes the price up, -1 = down, 0 = neutral, by keyword."
 }
