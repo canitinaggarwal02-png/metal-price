@@ -345,6 +345,14 @@
    "why": "export ban"
   },
   {
+   "date": "2026-12-02",
+   "title": "Cobalt Ore in Democratic Republic of the Congo Trade",
+   "source": "The Observatory of Economic Complexity",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLMXZ6c094Q2ZVZ3FmRTVRUHprUUx2RlZkVXVHdE9qTjVyNHhEd2ZySHdRUWxIeG1LSFNHbnROM202MUNzWHJ0MGltMGVHVmNtSTNZS0dVN3dsdXlSMGQyaDlXNlVKMlZqcGttRWx5V2hqWjkyZGhsQ1BB?oc=5",
+   "score": 0,
+   "why": ""
+  },
+  {
    "date": "2026-12-01",
    "title": "Congo suspends cobalt exports in fresh shock to global battery supply chains",
    "source": "Proactive Investors Australia",
@@ -471,14 +479,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5",
    "score": 1,
    "why": "suspend"
-  },
-  {
-   "date": "2026-11-30",
-   "title": "[SMM Analysis] DRC Cobalt Hydroxide Exports Fall 15.7% QoQ in Q3; Key Destinations: China and Southern Africa",
-   "source": "Shanghai Metals Market",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZTRfTHp2ZmVwSXphdWYwNGxMa216SlRRZkM2N2lmUjhrajUzRUhmc0h0N0FvR0NYQm5LN1FBcFdzVzcyenFXQTltTEFBNllLWU1Ec0sxdll0cV9NcFBaMFVIak54cTY1QldsYlpNa0ZTZkZUd0t3NlFSX1Rab3M0a1J4X0dpVTV6OGl2LXVkOUVnUGprdkZ0eWo2THhXbnN4S2szUy1tRVplTnpmeFVrWFc1WG16ZXFMd0t5U0RiTUt2TGtQTVRwSWZ1T0wyQURxTmpkZDZERW9BNnVwdW5JVVl5TlJjM0taSThWWWZwZ0lFeXhFUHo4R0FIdFV6Uld3MExvYnVpUXZvZw?oc=5",
-   "score": -1,
-   "why": "fall"
   }
  ],
  "nickel": [
@@ -963,6 +963,6 @@
    "why": "surge, rise, rising, gain, fall, falls"
   }
  ],
- "updated": "08 Dec 2026 18:41 IST",
+ "updated": "08 Dec 2026 19:21 IST",
  "note": "Headlines from Google News / Bing News RSS. score +1 = news that usually pushes the price up, -1 = down, 0 = neutral, by keyword."
 }
