@@ -42,7 +42,8 @@
   "2026-12-04": 49585.0,
   "2026-12-07": 49585.0,
   "2026-12-08": 49585.0,
-  "2026-12-09": 49585.0
+  "2026-12-09": 49585.0,
+  "2026-12-11": 49585.0
  },
  "nickel_lme": {
   "2025-01-02": 15010.0,
@@ -539,7 +540,7 @@
   "2026-12-09": 15160.0,
   "2026-12-10": 15240.0
  },
- "updated": "11 Dec 2026 09:58 IST",
+ "updated": "11 Dec 2026 23:38 IST",
  "note": "USD/tonne by date, recorded by this job. cobalt_lme_fm = LME Cobalt Fastmarkets MB month 2 (from 17 Oct 2026); cobalt_cme = CME Cobalt Metal (Fastmarkets) futures 2nd month settlement; cobalt_lme = LME physical (dailymetalprice.com); nickel_lme = LME nickel cash (westmetall.com).",
  "cobalt_lme_fm": {
   "2026-10-17": 48215.1,
@@ -636,7 +637,8 @@
   "2026-12-04": 54013.19,
   "2026-12-07": 53307.71,
   "2026-12-08": 52029.03,
-  "2026-12-09": 51918.8
+  "2026-12-09": 51918.8,
+  "2026-12-10": 50904.68
  },
  "cme_no_trading": [
   "2026-04-02",
@@ -778,8 +780,8 @@
   "2026-11-26"
  ],
  "log": {
-  "dmp_sample": "(VND) West African CFA Francs (XOF) Yemeni Rials (YER) Zambian Kwachas (ZMW) Cobalt Price (USD / Metric Ton) Price Date $49,585.00 Dec 9, 2026 $49,585.00 Dec 8, 2026 $49,585.00 Dec 7, 2026 $49,585.00 Dec 4, 2026 $49,585.00 Dec 3, 2026 Link directly to this result here: http://www.dailymetalprice.com/metalprices.php?c=co&amp;u=t&amp;d=5&amp;x=USD Metal Futures versus Options A futures contract is an obligation to buy ",
-  "dmp_rows": 5,
+  "dmp_sample": "",
+  "dmp_rows": 0,
   "nickel_rows": 240,
   "cme_backfill_added": 0
  }
