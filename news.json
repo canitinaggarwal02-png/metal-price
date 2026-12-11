@@ -1,6 +1,14 @@
 {
  "cobalt": [
   {
+   "date": "2026-12-11",
+   "title": "Cobalt product rally pauses this week; refined cobalt prices fall by 20,000 yuan; what are the expectations for the cobalt salt market going forward? [Weekly Review]",
+   "source": "Shanghai Metals Market",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPYkhJSHpIVXp0UWlWSEhoLUNVMFNVVnJPWWFTV2IwTjlNVmZrc29hUG9za2wxOXprYXlhU1ZYLUpzQWRnSGVYYWRvZHFlOXZIMnQ0S2JfeVN4SE1CVGR2Z21BS3d5R0NlblNRRENfdnJScklqdVFrRDBuV193R2RoQlVtMU5fcjJ2bXhIOFZRdUtQMDAwUTNXMUtOZW9pRWMyQkpSWGcwdjhhcmVXU29zb3U2TTB6LXA4TDlHWHJBRGdMczhvY0MzR1NjaktHUTJPUGZwcTlDbjRfemx2UW9hQm8xUDhrbEFWUVFmbHhDbVgzNHdhUHlLYnVtTEluV2VTeGYwelljWHViVEJmc21ETmNpMHRNT0hweFVRT2JTXzBoc2FYczlaUlAwaFlLcmZsaWZRRDZ2LWtmNFpTdEtCaWlScUZuc210NDR4WDdnd3ZSSHBE?oc=5",
+   "score": 0,
+   "why": "rally, fall"
+  },
+  {
    "date": "2026-12-10",
    "title": "Swiss mining giant raises copper cost forecast by 8.4% while Chinese rival grapples with 87,000 tonnes of unsold cobalt in Congo",
    "source": "Business Insider Africa",
@@ -471,14 +479,6 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBLMXZ6c094Q2ZVZ3FmRTVRUHprUUx2RlZkVXVHdE9qTjVyNHhEd2ZySHdRUWxIeG1LSFNHbnROM202MUNzWHJ0MGltMGVHVmNtSTNZS0dVN3dsdXlSMGQyaDlXNlVKMlZqcGttRWx5V2hqWjkyZGhsQ1BB?oc=5",
    "score": 0,
    "why": ""
-  },
-  {
-   "date": "2026-12-01",
-   "title": "Congo suspends cobalt exports in fresh shock to global battery supply chains",
-   "source": "Proactive Investors Australia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZWRKRVEyZUIzZHpRc2pTb2YtTHpfS3NHcjVUbW1DR1lxVlR1Wk9LenJZQnFCbHRRRTFDNHBTMXludkxtTklJZno2TmF6eHZYMHd3bmZwdnB0a25pOW8tVnBVc0s5ejl2TktSYzBlUWUzR19TaHYxVFBSdTN4NHdRX0pVRm8xdHR4bUE1RmtBRnVYQTlSQ2QtbDNPM0tOOTZOb2tKeWREc1pEVlJtNzcwLVRXN0w3Z2N1bUh5WDRR?oc=5",
-   "score": 1,
-   "why": "suspend"
   }
  ],
  "nickel": [
@@ -963,6 +963,6 @@
    "why": "rise, retreat"
   }
  ],
- "updated": "11 Dec 2026 23:38 IST",
+ "updated": "12 Dec 2026 00:26 IST",
  "note": "Headlines from Google News / Bing News RSS. score +1 = news that usually pushes the price up, -1 = down, 0 = neutral, by keyword."
 }
