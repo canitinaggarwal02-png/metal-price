@@ -1,18 +1,18 @@
 {
   "usd_inr": 92.585127,
-  "usd_inr_as_of": "22 Dec 2026 01:10 IST",
-  "updated": "22 Dec 2026 01:10 IST",
+  "usd_inr_as_of": "22 Dec 2026 01:46 IST",
+  "updated": "22 Dec 2026 01:46 IST",
   "missing": [],
   "sources": "dailymetalprice.com / tradingeconomics.com (LME cobalt), westmetall.com (LME nickel cash), lme.com LME Cobalt Fastmarkets MB Month 2 closing, backup cmegroup.com Cobalt Metal (Fastmarkets) 2nd month (international cobalt), open.er-api.com (USD/INR)",
   "cobalt_lme": 49585.0,
-  "cobalt_lme_as_of": "22 Dec 2026 01:10 IST",
+  "cobalt_lme_as_of": "22 Dec 2026 01:46 IST",
   "nickel_lme": 14805.0,
-  "nickel_lme_as_of": "22 Dec 2026 01:10 IST",
+  "nickel_lme_as_of": "22 Dec 2026 01:46 IST",
   "cobalt_intl": 49163.08,
-  "cobalt_intl_as_of": "22 Dec 2026 01:10 IST",
+  "cobalt_intl_as_of": "22 Dec 2026 01:46 IST",
   "cobalt_intl_source": "LME Cobalt Fastmarkets MB, Month 2 closing (lme.com)",
   "cobalt_lme_fm": 49163.08,
-  "cobalt_lme_fm_as_of": "22 Dec 2026 01:10 IST",
+  "cobalt_lme_fm_as_of": "22 Dec 2026 01:46 IST",
   "cobalt_cme": 49824.41,
-  "cobalt_cme_as_of": "22 Dec 2026 01:10 IST"
+  "cobalt_cme_as_of": "22 Dec 2026 01:46 IST"
 }
