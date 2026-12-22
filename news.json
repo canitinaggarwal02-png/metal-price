@@ -161,6 +161,14 @@
    "why": ""
   },
   {
+   "date": "2026-12-18",
+   "title": "LME Cobalt Day-21 Jan '27 Futures Price History",
+   "source": "Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sNmxPRDNIc0l1TFBwYlNTbFI0XzZNSXQya0pFTVdHbFVZQmFtLXFwZFpnV29OQzI1QS16eHRxazRTQWZCcjE1M0JWUGRxNTMwWVZEcmRSZnV3bFVyY3o0WkFHQmRUTTFWRjhIT3JHNzFRM3hWcXRrcXpxdw?oc=5",
+   "score": 0,
+   "why": ""
+  },
+  {
    "date": "2026-12-17",
    "title": "SMM Analysis | NCM precursor prices fall as cobalt sulphate leads feedstock declines",
    "source": "Shanghai Metals Market",
@@ -471,14 +479,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JdGFDUktmLU9ycGpmNVlxdnAwcHNBaDBaN3d1NGM0dVVUei1aWGVhWF95MHNnSGR3WFNwR1F2WVVqZ0Y3bldPY0hwcUhPNHMwdUZYU2tsN3JCYm9j?oc=5",
    "score": 0,
    "why": ""
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Cobalt product rally pauses this week; refined cobalt prices fall by 20,000 yuan; what are the expectations for the cobalt salt market going forward? [Weekly Review]",
-   "source": "Shanghai Metals Market",
-   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPYkhJSHpIVXp0UWlWSEhoLUNVMFNVVnJPWWFTV2IwTjlNVmZrc29hUG9za2wxOXprYXlhU1ZYLUpzQWRnSGVYYWRvZHFlOXZIMnQ0S2JfeVN4SE1CVGR2Z21BS3d5R0NlblNRRENfdnJScklqdVFrRDBuV193R2RoQlVtMU5fcjJ2bXhIOFZRdUtQMDAwUTNXMUtOZW9pRWMyQkpSWGcwdjhhcmVXU29zb3U2TTB6LXA4TDlHWHJBRGdMczhvY0MzR1NjaktHUTJPUGZwcTlDbjRfemx2UW9hQm8xUDhrbEFWUVFmbHhDbVgzNHdhUHlLYnVtTEluV2VTeGYwelljWHViVEJmc21ETmNpMHRNT0hweFVRT2JTXzBoc2FYczlaUlAwaFlLcmZsaWZRRDZ2LWtmNFpTdEtCaWlScUZuc210NDR4WDdnd3ZSSHBE?oc=5",
-   "score": 0,
-   "why": "rally, fall"
   }
  ],
  "nickel": [
@@ -963,6 +963,6 @@
    "why": ""
   }
  ],
- "updated": "22 Dec 2026 22:50 IST",
+ "updated": "22 Dec 2026 23:28 IST",
  "note": "Headlines from Google News / Bing News RSS. score +1 = news that usually pushes the price up, -1 = down, 0 = neutral, by keyword."
 }
