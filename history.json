@@ -53,7 +53,8 @@
   "2026-12-19": 49585.0,
   "2026-12-21": 49585.0,
   "2026-12-22": 49585.0,
-  "2026-12-23": 49585.0
+  "2026-12-23": 49585.0,
+  "2026-12-24": 49585.0
  },
  "nickel_lme": {
   "2025-01-02": 15010.0,
@@ -556,9 +557,10 @@
   "2026-12-17": 14925.0,
   "2026-12-18": 14805.0,
   "2026-12-21": 14900.0,
-  "2026-12-22": 14770.0
+  "2026-12-22": 14770.0,
+  "2026-12-23": 14740.0
  },
- "updated": "23 Dec 2026 23:24 IST",
+ "updated": "24 Dec 2026 14:20 IST",
  "note": "USD/tonne by date, recorded by this job. cobalt_lme_fm = LME Cobalt Fastmarkets MB month 2 (from 17 Oct 2026); cobalt_cme = CME Cobalt Metal (Fastmarkets) futures 2nd month settlement; cobalt_lme = LME physical (dailymetalprice.com); nickel_lme = LME nickel cash (westmetall.com).",
  "cobalt_lme_fm": {
   "2026-10-17": 48215.1,
@@ -620,7 +622,8 @@
   "2026-12-19": 49163.08,
   "2026-12-21": 49163.08,
   "2026-12-22": 49052.85,
-  "2026-12-23": 49052.85
+  "2026-12-23": 49052.85,
+  "2026-12-24": 49052.85
  },
  "cobalt_cme": {
   "2026-10-09": 48391.41,
@@ -818,7 +821,7 @@
  "log": {
   "dmp_sample": "",
   "dmp_rows": 0,
-  "nickel_rows": 248,
+  "nickel_rows": 249,
   "cme_backfill_added": 0
  }
 }
